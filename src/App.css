@@ -1,0 +1,118 @@
+.main-bg {
+  min-height: 100vh;
+  background: #eef0f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.header {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.calculator {
+  background: #252525;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 32px 24px 32px;
+  width: 450px;
+}
+
+.display {
+  background: #000000;
+  color: #22f207;
+  font-size: 2.2rem;
+  font-weight: 500;
+  border-radius: 12px;
+  padding: 18px 15px;
+  width: 100%;
+  margin-bottom: 18px;
+  text-align: right;
+  font-family: 'Montserrat', Arial, sans-serif;
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  width: 100%;
+}
+
+.button {
+  font-size: 1.5rem;
+  padding: 18px 0;
+  border-radius: 8px;
+  border: none;
+  background: #505050;
+  color: #ffffff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, filter 0.2s, transform 0.15s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+}
+
+/* --- HOVER EFFECTS --- */
+.button:hover {
+  filter: brightness(1.2);
+  transform: scale(1.07);
+}
+
+.button.operator {
+  background: #701616;
+}
+
+.button.operator:hover {
+  background: #8b2020;
+}
+
+.button.clear {
+  background: #e0544c;
+  color: #fff;
+}
+
+.button.clear:hover {
+  background: #ba3327;
+}
+
+.button.equal {
+  background: #77c2fa;
+}
+
+.button.equal:hover {
+  background: #4c98dc;
+}
+
+.button.footer {
+  background: #701616;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 500;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 24px;
+  padding: 16px 0;
+  letter-spacing: 2px;
+  text-align: center;
+  transition: background 0.2s, filter 0.2s, transform 0.15s;
+}
+
+.button.footer:hover {
+  background: #8b2020;
+  filter: brightness(1.15);
+  transform: scale(1.04);
+}
+
+.button:active {
+  filter: brightness(0.90);
+}
